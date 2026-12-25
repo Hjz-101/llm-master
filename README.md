@@ -20,6 +20,11 @@
 
 ---
 
+> 📚 **个人学习整理（Fork）**：本仓库 Fork 自 [youngyangyang04/llm-master](https://github.com/youngyangyang04/llm-master)，原教程正文（`docs/`）未做任何改动。
+> 零基础六阶段学习计划、进度打卡表与阶段笔记模板见 **[study/ 学习区](study/README.md)**。
+
+---
+
 网上从来不缺大模型资料，缺的是一条真正适合程序员的学习路径。
 
 `LLM Master` 不是零散文章的合集，而是一套从**基础认知 → 应用开发 → RAG → Agent → 微调与部署 → Transformer → 项目与面试**逐级展开的完整知识体系。它关心的不只是“这个概念是什么”，更关心：为什么这样设计、工程上如何落地、出了问题怎么排查、面试时如何讲清楚。
